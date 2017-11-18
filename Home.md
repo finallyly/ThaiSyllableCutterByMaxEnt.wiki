@@ -1,0 +1,4 @@
+Welcome to the ThaiSyllableCutterByMaxEnt wiki!
+* We use maxent to model the thai syllable cutter problem.<br>
+* The software is here http://www.logos.ic.i.u-tokyo.ac.jp/~tsuruoka/maxent/ <br>
+* first we reuse the postage example's feature w-2 w-1 w0 w1 w2, w-10, w01, w-11, the sentence accuracy is  86.41%
